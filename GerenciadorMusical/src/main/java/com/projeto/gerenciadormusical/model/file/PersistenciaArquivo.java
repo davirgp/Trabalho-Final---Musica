@@ -7,11 +7,6 @@ import java.io.PrintWriter;
 import java.nio.charset.StandardCharsets;
 import java.util.Scanner;
 
-/**
- * Responsavel apenas por ler e escrever texto bruto em disco.
- * Nao sabe nada sobre o formato (JSON/XML/CSV) nem sobre as entidades:
- * essa responsabilidade fica com o Serializador correspondente.
- */
 public class PersistenciaArquivo {
 
     public void salvar(String conteudo, String caminhoArquivo) throws IOException {
