@@ -4,11 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-/**
- * Representa um album, que contem uma lista de musicas (composicao).
- * Atributos exigidos pelo enunciado: nome, ano de lancamento e a lista de musicas.
- * O campo "id" e "idArtista" sao detalhes internos de persistencia.
- */
 public class Album {
 
     private int id;
