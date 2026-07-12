@@ -4,11 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-/**
- * Representa um artista, que contem uma lista de albuns (composicao).
- * Atributos exigidos pelo enunciado: nome e a lista de albuns.
- * O campo "id" e um detalhe interno de persistencia.
- */
 public class Artista {
 
     private int id;
