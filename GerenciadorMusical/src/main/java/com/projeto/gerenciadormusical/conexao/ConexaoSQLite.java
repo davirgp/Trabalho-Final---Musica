@@ -5,9 +5,6 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.sql.Statement;
 
-/**
- * Abre a conexao com o banco SQLite e garante que as tabelas existam.
- */
 public class ConexaoSQLite {
 
     private final Connection conexao;
