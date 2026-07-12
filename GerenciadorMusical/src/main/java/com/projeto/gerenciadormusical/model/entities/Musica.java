@@ -2,13 +2,6 @@ package com.projeto.gerenciadormusical.model.entities;
 
 import java.util.Objects;
 
-/**
- * Representa uma musica dentro de um album.
- * Atributos exigidos pelo enunciado: titulo e duracao.
- * O campo "id" e o campo "idAlbum" sao detalhes internos de persistencia
- * (chave primaria e chave estrangeira), necessarios para localizar,
- * atualizar e remover o registro tanto em arquivo quanto no banco.
- */
 public class Musica {
 
     private int id;
