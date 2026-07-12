@@ -24,13 +24,6 @@ import javax.swing.JLabel;
 import javax.swing.JOptionPane;
 import javax.swing.JPanel;
 
-/**
- * Tela inicial do sistema. Escolhe o tipo de persistencia (arquivo JSON ou
- * banco SQLite) e monta a cadeia de dependencias (DAO -> Repositorio ->
- * Controller) antes de abrir as telas de cadastro. Essa e a demonstracao
- * pratica da Inversao de Dependencia: os Controllers so conhecem as
- * interfaces IDAOArtista/IDAOAlbum/IDAOMusica.
- */
 public class TelaPrincipal extends JFrame {
 
     private ArtistaController artistaController;
