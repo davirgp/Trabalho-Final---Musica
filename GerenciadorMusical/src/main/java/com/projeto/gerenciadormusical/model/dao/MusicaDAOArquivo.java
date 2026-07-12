@@ -6,11 +6,6 @@ import com.projeto.gerenciadormusical.model.file.ISerializadorMusica;
 import com.projeto.gerenciadormusical.model.file.PersistenciaArquivo;
 import java.util.List;
 
-/**
- * Implementacao do IDAOMusica que persiste em arquivo (JSON, via Serializador).
- * A troca entre "salvar em arquivo" e "salvar em banco" e transparente para
- * quem usa IDAOMusica, gracas a Inversao de Dependencia.
- */
 public class MusicaDAOArquivo implements IDAOMusica {
 
     private final ISerializadorMusica serializador;
