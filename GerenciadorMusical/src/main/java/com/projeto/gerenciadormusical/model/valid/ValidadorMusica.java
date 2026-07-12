@@ -3,9 +3,6 @@ package com.projeto.gerenciadormusical.model.valid;
 import com.projeto.gerenciadormusical.model.entities.Musica;
 import com.projeto.gerenciadormusical.model.exceptions.MusicaException;
 
-/**
- * Responsavel por validar os dados vindos da tela antes de virarem um objeto Musica.
- */
 public class ValidadorMusica {
 
     public Musica validar(String titulo, String duracaoTexto) {
